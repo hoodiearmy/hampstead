@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cacute" format="2">
+  <advance width="451"/>
+  <unicode hex="0107"/>
+  <outline>
+    <contour>
+      <point x="357" y="462" type="line"/>
+      <point x="351" y="451"/>
+      <point x="346" y="444"/>
+      <point x="336" y="444" type="curve"/>
+      <point x="326" y="444"/>
+      <point x="321" y="451"/>
+      <point x="312" y="465" type="curve"/>
+      <point x="293" y="476"/>
+      <point x="270" y="482"/>
+      <point x="242" y="482" type="curve"/>
+      <point x="113" y="482"/>
+      <point x="24" y="389"/>
+      <point x="24" y="238" type="curve"/>
+      <point x="24" y="87"/>
+      <point x="113" y="-6"/>
+      <point x="253" y="-6" type="curve"/>
+      <point x="340" y="-6"/>
+      <point x="402" y="31"/>
+      <point x="438" y="106" type="curve"/>
+      <point x="377" y="148" type="line"/>
+      <point x="351" y="104"/>
+      <point x="315" y="81"/>
+      <point x="262" y="81" type="curve"/>
+      <point x="183" y="81"/>
+      <point x="139" y="137"/>
+      <point x="139" y="238" type="curve"/>
+      <point x="139" y="339"/>
+      <point x="181" y="398"/>
+      <point x="259" y="398" type="curve"/>
+      <point x="304" y="398"/>
+      <point x="335" y="367"/>
+      <point x="351" y="300" type="curve"/>
+      <point x="407" y="300" type="line"/>
+      <point x="413" y="462" type="line"/>
+    </contour>
+    <contour>
+      <point x="284" y="543" type="line"/>
+      <point x="374" y="672" type="line"/>
+      <point x="256" y="672" type="line"/>
+      <point x="207" y="543" type="line"/>
+    </contour>
+  </outline>
+</glyph>

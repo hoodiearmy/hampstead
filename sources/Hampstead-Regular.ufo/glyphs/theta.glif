@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="theta" format="2">
+  <advance width="505"/>
+  <unicode hex="03B8"/>
+  <outline>
+    <contour>
+      <point x="249" y="728" type="curve"/>
+      <point x="122" y="728"/>
+      <point x="25" y="570"/>
+      <point x="25" y="361" type="curve"/>
+      <point x="25" y="152"/>
+      <point x="122" y="-6"/>
+      <point x="249" y="-6" type="curve"/>
+      <point x="377" y="-6"/>
+      <point x="473" y="152"/>
+      <point x="473" y="361" type="curve"/>
+      <point x="473" y="570"/>
+      <point x="377" y="728"/>
+    </contour>
+    <contour>
+      <point x="136" y="400" type="line"/>
+      <point x="139" y="543"/>
+      <point x="185" y="647"/>
+      <point x="249" y="647" type="curve"/>
+      <point x="314" y="647"/>
+      <point x="360" y="543"/>
+      <point x="363" y="400" type="curve"/>
+    </contour>
+    <contour>
+      <point x="363" y="322" type="line"/>
+      <point x="360" y="179"/>
+      <point x="314" y="76"/>
+      <point x="249" y="76" type="curve"/>
+      <point x="185" y="76"/>
+      <point x="139" y="179"/>
+      <point x="136" y="322" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

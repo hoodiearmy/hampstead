@@ -1,5 +1,7 @@
 # Hampstead
 
+![Hampstead set in words: Latin, Greek and Cyrillic](documentation/specimen.png)
+
 A typeface after the station names fired into the platform walls of London's tube lines in 1906 and 1907.
 
 The stations of those lines, designed by the architect Leslie Green, had their names in tall tiled capitals along the
@@ -9,16 +11,40 @@ opened in 1907. The outlines are drawn by hand after freely licensed photographs
 ## What it holds
 
 - One weight, upright. Every stroke that ends has a serif; only the round O has none.
-- More than 900 characters: Latin for the languages of Europe and for Vietnamese, Greek of today and in the old
+- More than 950 characters: Latin for the languages of Europe and for Vietnamese, Greek of today and in the old
   spelling, and Cyrillic, including Kazakh, Kyrgyz, Tajik and Tatar.
 - Figures, punctuation, and arrows in the manner of the painted signs of 1907.
 - Accents that attach to any letter.
+- Three stylistic sets: a G without its upper serif (`ss01`), a C without the point on its back (`ss02`) and a G with a
+  tall upper serif (`ss03`).
 
 The walls had capitals only, and not all of them. The small letters, Greek, Cyrillic and most signs are our own, worked
-out from the letters that survive.
+out from the letters that survive. [How it was drawn](documentation/DESIGN.md) says which letter comes from where.
 
-## Status
+## Use it
 
-The font is being prepared for release. Its files and sources aren't here yet.
+Install [`Hampstead-Regular.ttf`](fonts/ttf/Hampstead-Regular.ttf) or
+[`Hampstead-Regular.otf`](fonts/otf/Hampstead-Regular.otf), not both. The letters are the same.
+
+## Can you read these letters every day?
+
+Readers of Greek, Vietnamese, Russian, Ukrainian, Serbian, Bulgarian, Kazakh, Kyrgyz, Tajik and Skolt Sámi haven't
+looked at theirs yet. If something looks wrong to you, please open an issue. A picture helps.
+
+## Build it
+
+You need Node 18 or newer, and Python with fontTools 4.63.
+
+```
+sh sources/build.sh
+```
+
+The drawings are in `sources/letters/`. The build writes both font files, and `sources/Hampstead-Regular.ufo` for font
+editors.
+
+## License
+
+The SIL Open Font License, version 1.1: see [OFL.txt](OFL.txt). You may use the font for anything, change it and pass it
+on. You may not sell it by itself.
 
 This project isn't connected with or endorsed by Transport for London.

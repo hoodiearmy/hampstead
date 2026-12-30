@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="347"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="87" y="665" type="curve"/>
+      <point x="58" y="665"/>
+      <point x="35" y="642"/>
+      <point x="35" y="613" type="curve"/>
+      <point x="35" y="585"/>
+      <point x="58" y="561"/>
+      <point x="87" y="561" type="curve"/>
+      <point x="115" y="561"/>
+      <point x="139" y="585"/>
+      <point x="139" y="613" type="curve"/>
+      <point x="139" y="642"/>
+      <point x="115" y="665"/>
+    </contour>
+    <contour>
+      <point x="260" y="665" type="curve"/>
+      <point x="232" y="665"/>
+      <point x="209" y="642"/>
+      <point x="209" y="613" type="curve"/>
+      <point x="209" y="585"/>
+      <point x="232" y="561"/>
+      <point x="260" y="561" type="curve"/>
+      <point x="289" y="561"/>
+      <point x="312" y="585"/>
+      <point x="312" y="613" type="curve"/>
+      <point x="312" y="642"/>
+      <point x="289" y="665"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0306" format="2">
+  <unicode hex="0306"/>
+  <outline>
+    <contour>
+      <point x="-356" y="677" type="line"/>
+      <point x="-351" y="595"/>
+      <point x="-302" y="543"/>
+      <point x="-238" y="543" type="curve"/>
+      <point x="-174" y="543"/>
+      <point x="-125" y="595"/>
+      <point x="-120" y="677" type="curve"/>
+      <point x="-184" y="677" type="line"/>
+      <point x="-189" y="631"/>
+      <point x="-210" y="613"/>
+      <point x="-238" y="613" type="curve"/>
+      <point x="-266" y="613"/>
+      <point x="-287" y="631"/>
+      <point x="-292" y="677" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

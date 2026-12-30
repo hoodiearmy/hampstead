@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <outline>
+    <contour>
+      <point x="-210" y="543" type="line"/>
+      <point x="-207" y="569" type="line"/>
+      <point x="-189" y="592"/>
+      <point x="-161" y="602"/>
+      <point x="-161" y="639" type="curve"/>
+      <point x="-161" y="672"/>
+      <point x="-186" y="695"/>
+      <point x="-228" y="695" type="curve"/>
+      <point x="-264" y="695"/>
+      <point x="-292" y="677"/>
+      <point x="-297" y="641" type="curve"/>
+      <point x="-257" y="636" type="line"/>
+      <point x="-255" y="651"/>
+      <point x="-247" y="659"/>
+      <point x="-233" y="659" type="curve"/>
+      <point x="-220" y="659"/>
+      <point x="-210" y="651"/>
+      <point x="-210" y="636" type="curve"/>
+      <point x="-210" y="608"/>
+      <point x="-256" y="600"/>
+      <point x="-256" y="566" type="curve"/>
+      <point x="-256" y="543" type="line"/>
+    </contour>
+  </outline>
+</glyph>

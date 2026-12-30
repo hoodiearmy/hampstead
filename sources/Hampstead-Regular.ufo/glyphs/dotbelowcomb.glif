@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <unicode hex="0323"/>
+  <outline>
+    <contour>
+      <point x="-238" y="-52" type="curve"/>
+      <point x="-270" y="-52"/>
+      <point x="-295" y="-78"/>
+      <point x="-295" y="-109" type="curve"/>
+      <point x="-295" y="-141"/>
+      <point x="-270" y="-167"/>
+      <point x="-238" y="-167" type="curve"/>
+      <point x="-206" y="-167"/>
+      <point x="-181" y="-141"/>
+      <point x="-181" y="-109" type="curve"/>
+      <point x="-181" y="-78"/>
+      <point x="-206" y="-52"/>
+    </contour>
+  </outline>
+</glyph>

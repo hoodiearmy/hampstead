@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordfeminine" format="2">
+  <advance width="332"/>
+  <unicode hex="00AA"/>
+  <outline>
+    <contour>
+      <point x="51" y="423" type="line"/>
+      <point x="51" y="414"/>
+      <point x="40" y="406"/>
+      <point x="27" y="406" type="curve"/>
+      <point x="27" y="385" type="line"/>
+      <point x="120" y="385" type="line"/>
+      <point x="120" y="406" type="line"/>
+      <point x="110" y="406"/>
+      <point x="102" y="414"/>
+      <point x="102" y="423" type="curve"/>
+      <point x="123" y="495" type="line"/>
+      <point x="210" y="495" type="line"/>
+      <point x="231" y="423" type="line"/>
+      <point x="231" y="414"/>
+      <point x="223" y="406"/>
+      <point x="213" y="406" type="curve"/>
+      <point x="213" y="385" type="line"/>
+      <point x="306" y="385" type="line"/>
+      <point x="306" y="406" type="line"/>
+      <point x="293" y="406"/>
+      <point x="282" y="414"/>
+      <point x="282" y="423" type="curve"/>
+      <point x="200" y="700" type="line"/>
+      <point x="132" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="166" y="645" type="line"/>
+      <point x="199" y="534" type="line"/>
+      <point x="134" y="534" type="line"/>
+    </contour>
+    <contour>
+      <point x="27" y="263" type="line"/>
+      <point x="307" y="263" type="line"/>
+      <point x="307" y="322" type="line"/>
+      <point x="27" y="322" type="line"/>
+    </contour>
+  </outline>
+</glyph>

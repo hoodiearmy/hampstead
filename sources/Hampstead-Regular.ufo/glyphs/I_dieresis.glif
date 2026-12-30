@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis" format="2">
+  <advance width="319"/>
+  <unicode hex="00CF"/>
+  <unicode hex="03AA"/>
+  <unicode hex="0407"/>
+  <outline>
+    <contour>
+      <point x="102" y="84" type="line"/>
+      <point x="102" y="64"/>
+      <point x="85" y="48"/>
+      <point x="63" y="48" type="curve"/>
+      <point x="63" y="0" type="line"/>
+      <point x="256" y="0" type="line"/>
+      <point x="256" y="48" type="line"/>
+      <point x="234" y="48"/>
+      <point x="217" y="64"/>
+      <point x="217" y="84" type="curve"/>
+      <point x="217" y="616" type="line"/>
+      <point x="217" y="636"/>
+      <point x="234" y="652"/>
+      <point x="256" y="652" type="curve"/>
+      <point x="256" y="700" type="line"/>
+      <point x="63" y="700" type="line"/>
+      <point x="63" y="652" type="line"/>
+      <point x="85" y="652"/>
+      <point x="102" y="636"/>
+      <point x="102" y="616" type="curve"/>
+    </contour>
+    <contour>
+      <point x="73" y="875" type="curve"/>
+      <point x="44" y="875"/>
+      <point x="21" y="852"/>
+      <point x="21" y="823" type="curve"/>
+      <point x="21" y="795"/>
+      <point x="44" y="771"/>
+      <point x="73" y="771" type="curve"/>
+      <point x="101" y="771"/>
+      <point x="125" y="795"/>
+      <point x="125" y="823" type="curve"/>
+      <point x="125" y="852"/>
+      <point x="101" y="875"/>
+    </contour>
+    <contour>
+      <point x="246" y="875" type="curve"/>
+      <point x="218" y="875"/>
+      <point x="195" y="852"/>
+      <point x="195" y="823" type="curve"/>
+      <point x="195" y="795"/>
+      <point x="218" y="771"/>
+      <point x="246" y="771" type="curve"/>
+      <point x="275" y="771"/>
+      <point x="298" y="795"/>
+      <point x="298" y="823" type="curve"/>
+      <point x="298" y="852"/>
+      <point x="275" y="875"/>
+    </contour>
+  </outline>
+</glyph>
