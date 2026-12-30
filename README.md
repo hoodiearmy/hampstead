@@ -21,6 +21,18 @@ opened in 1907. The outlines are drawn by hand after freely licensed photographs
 The walls had capitals only, and not all of them. The small letters, Greek, Cyrillic and most signs are our own, worked
 out from the letters that survive. [How it was drawn](documentation/DESIGN.md) says which letter comes from where.
 
+## The letters
+
+![Latin: the 26 capitals, the 26 small letters, and 220 letters with accents or for further languages](documentation/sheet-latin.png)
+
+![Figures, fractions, punctuation, money and other signs, and ten arrows with barbed heads](documentation/sheet-signs.png)
+
+![Greek capitals and small letters, those with today's accents, and 218 of the old spelling](documentation/sheet-greek.png)
+
+![Cyrillic: 64 capitals and 64 small letters](documentation/sheet-cyrillic.png)
+
+![Vietnamese: letters with hooks, horns, dots below and double accents](documentation/sheet-vietnamese.png)
+
 ## Use it
 
 Install [`Hampstead-Regular.ttf`](fonts/ttf/Hampstead-Regular.ttf) or
