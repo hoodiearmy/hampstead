@@ -23,17 +23,26 @@ out from the letters that survive. [How it was drawn](documentation/DESIGN.md) s
 
 ## On the walls
 
-<img src="documentation/photographs/heath-street.jpg" width="49%" alt="HEATH STREET in brown on yellow-lit cream tiles, the name first planned for Hampstead station">
-<img src="documentation/photographs/caledonian-road.jpg" width="49%" alt="CALEDONIAN ROAD in dark brown on white tiles; the C has a small point on its back">
-<img src="documentation/photographs/chalk-farm.jpg" width="49%" alt="CHALK FARM in dark red on cream tiles; the C has a smooth back">
-<img src="documentation/photographs/belsize-park.jpg" width="49%" alt="BELSIZE PARK in dark red on cream tiles, with two dots before and between the words">
-<img src="documentation/photographs/holloway-road.jpg" width="49%" alt="HOLLOWAY ROAD in dark brown on white tiles, above bands of brown and orange">
-<img src="documentation/photographs/tufnell-park.jpg" width="49%" alt="TUFNELL PARK in dark purple on white tiles, above two orange bands">
-<img src="documentation/photographs/covent-garden.jpg" width="49%" alt="COVENT GARDEN in near-black on white tiles, above two yellow bands">
-<img src="documentation/photographs/gillespie-road.jpg" width="49%" alt="GILLESPIE ROAD in dark red on white tiles, beside a painted arch with WAY OUT and an arrow">
+<table>
+  <tr>
+    <td width="50%"><img src="documentation/photographs/heath-street.jpg" alt="HEATH STREET in brown on yellow-lit cream tiles, the name first planned for Hampstead station"><br>Heath Street, the name first planned for Hampstead. Photo: dilettantiquity</td>
+    <td width="50%"><img src="documentation/photographs/caledonian-road.jpg" alt="CALEDONIAN ROAD in dark brown on white tiles; the C has a small point on its back"><br>Caledonian Road. Photo: Sunil060902</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="documentation/photographs/chalk-farm.jpg" alt="CHALK FARM in dark red on cream tiles; the C has a smooth back"><br>Chalk Farm. Photo: Sunil060902</td>
+    <td width="50%"><img src="documentation/photographs/belsize-park.jpg" alt="BELSIZE PARK in dark red on cream tiles, with two dots before and between the words"><br>Belsize Park. Photo: Sunil060902</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="documentation/photographs/holloway-road.jpg" alt="HOLLOWAY ROAD in dark brown on white tiles, above bands of brown and orange"><br>Holloway Road. Photo: Sunil060902</td>
+    <td width="50%"><img src="documentation/photographs/tufnell-park.jpg" alt="TUFNELL PARK in dark purple on white tiles, above two orange bands"><br>Tufnell Park. Photo: Sunil060902</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="documentation/photographs/covent-garden.jpg" alt="COVENT GARDEN in near-black on white tiles, above two yellow bands"><br>Covent Garden. Photo: Sunil060902</td>
+    <td width="50%"><img src="documentation/photographs/gillespie-road.jpg" alt="GILLESPIE ROAD in dark red on white tiles, beside a painted arch with WAY OUT and an arrow"><br>Gillespie Road, now Arsenal. Photo: Christopher Hilton</td>
+  </tr>
+</table>
 
-Heath Street, Caledonian Road, Chalk Farm, Belsize Park, Holloway Road, Tufnell Park, Covent Garden, and Gillespie Road,
-which is now Arsenal. The photographs aren't ours: [who took them](documentation/photographs/CREDITS.md).
+The photographs have [their own licenses](documentation/photographs/CREDITS.md).
 
 ## In the font
 
@@ -72,7 +81,5 @@ editors.
 
 The SIL Open Font License, version 1.1: see [OFL.txt](OFL.txt). You may use the font for anything, change it and pass it
 on. You may not sell it by itself.
-
-The photographs have licenses of their own, which are named in [their credits](documentation/photographs/CREDITS.md).
 
 This project isn't connected with or endorsed by Transport for London.
